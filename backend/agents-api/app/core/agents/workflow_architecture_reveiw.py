@@ -90,7 +90,6 @@ class TeamsAgentsReviewArchitectureReview:
             if isinstance(json_response, JSON):
                 data_json_response = json.loads(json_response.text.plain)
             elif isinstance(json_response, str):
-                print("Entrei na String")
                 safe = json_response.replace("\\", "\\\\").replace("```json", "").replace("}\n```", "}\n")
                 data_json_response = json.loads(safe)
             
